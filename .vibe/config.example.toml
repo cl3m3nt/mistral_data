@@ -1,0 +1,17 @@
+# Example Mistral Vibe project config for the mistral_data MCP server.
+#
+# Copy this file to .vibe/config.toml (git-ignored) and replace the paths
+# with the absolute ones on your machine:
+#   cp .vibe/config.example.toml .vibe/config.toml
+#
+# Note: use [[mcp_servers]] (array of tables), not [mcp_servers.<name>].
+
+[[mcp_servers]]
+# Alias used by Vibe to prefix the server's tool names.
+name = "mistral_data"
+transport = "stdio"
+# Python interpreter of the environment where `mcp` is installed.
+command = "/path/to/env/bin/python"
+args = ["/path/to/mistral_data/src/mcp/server.py"]
+# Repo root, so relative paths in the server (e.g. data.db) resolve.
+cwd = "/path/to/mistral_data"

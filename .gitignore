@@ -75,3 +75,5 @@ conversation/
 /src/notebook/
 /src/prompt/
 /test/
+# Mistral Vibe local config (machine-specific paths); example is committed
+.vibe/config.toml
