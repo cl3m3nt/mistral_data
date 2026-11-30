@@ -61,6 +61,10 @@ logs/
 # Agent local db
 .adk
 
+# SQLite
+data.db
+db/data.db
+
 # Conversation files
 conversation/
 
